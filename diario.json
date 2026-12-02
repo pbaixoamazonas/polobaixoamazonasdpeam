@@ -1576,5 +1576,35 @@
     "auto": false
    }
   ]
+ },
+ {
+  "edicao": 2782,
+  "data": "2026-11-30",
+  "url": "https://diario.defensoria.am.def.br/wp-content/uploads/2026/11/Edicao_2782-2026__publicada_em_30_novembro_de_2026.pdf",
+  "atos": [
+   {
+    "id": "2782-0-2",
+    "numero": "PORTARIA Nº 1261/2026-GSPG/DPE/AM",
+    "categorias": [
+     "designacao",
+     "plantao"
+    ],
+    "resumo": "Autorizar envolvendo Rachel Phanuelly Marinho e Silva, Stefany Coimbra Schmidt",
+    "trecho": "III - AUTORIZAR a substituição da Defensora Pública Patrícia Sousa Barros Leal, designada para a semana 10 do Plantão do Polo do Médio Madeira, correspondente ao período de 30/11 a 06/12, pelo Defensor Público Karleno José Pereira; IV - DETERMINAR a seguinte escala de substituição entre os Polos e Unidades do Interior ",
+    "sugestao": null,
+    "auto": false
+   },
+   {
+    "id": "2782-2-0",
+    "numero": "PORTARIA Nº 2156/2026-GDPG/DPE/AM",
+    "categorias": [
+     "afastamento"
+    ],
+    "resumo": "Ato envolvendo Rachel Phanuelly Marinho e Silva, Monalysa Helena Lima Façanha, Gabriela Carvalho Calheiros Falcão, Camila Assunção Cavalcante, Stefany Coimbra Schmidt, Fernando Figueiredo Prestes, Christiano Pinheiro da Costa",
+    "trecho": "PORTARIA Nº 2156/2026-GDPG/DPE/AM O DEFENSOR PÚBLICO GERAL DO ESTADO DO AMAZONA inciso VIII, da Lei Complementar nº 01 de 30 de março de 1990 21 de julho de 2004; RESO I- APROVAR a ESCALA DE FÉRIAS para o exercício de 2027 Amazonas - DPE/AM, conforme anexo único. GABINETE DO DEFENSOR PÚBLICO GERAL DO ESTADO D Rafael Vi",
+    "sugestao": null,
+    "auto": false
+   }
+  ]
  }
 ]
