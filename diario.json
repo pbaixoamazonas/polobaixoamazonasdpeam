@@ -1625,5 +1625,53 @@
     "auto": false
    }
   ]
+ },
+ {
+  "edicao": 2785,
+  "data": "2026-12-03",
+  "url": "https://diario.defensoria.am.def.br/wp-content/uploads/2026/12/Edicao_2785-2026__publicada_em_03_dezembro_de_2026.pdf",
+  "atos": [
+   {
+    "id": "2785-0-0",
+    "numero": "PORTARIA Nº 1971/2026-GDPG/DPE/AM",
+    "categorias": [
+     "afastamento",
+     "plantao"
+    ],
+    "resumo": "Autorizar",
+    "trecho": "IV - AUTORIZAR a suspensão do expediente e do atendimento nas unidades da Defensoria Pública situadas no interior e na Região Metropolitana, nas datas comemorativas de aniversário, fundação ou instalação dos respectivos municípios, conforme o Anexo Único, exclusivamente nas unidades localizadas no município aniversaria",
+    "sugestao": null,
+    "auto": false
+   },
+   {
+    "id": "2785-1-0",
+    "numero": "PORTARIA Nº 2228/2026-GDPG/DPE/AM",
+    "categorias": [
+     "geral"
+    ],
+    "resumo": "Autorizar envolvendo Christiano Pinheiro da Costa",
+    "trecho": "I - AUTORIZAR o deslocamento de Christiano Pinheiro da Costa, Defensor Público de 1ª Classe, no trecho Manaus/Brasília/Manaus, no período de 16 a 17 de dezembro de 2026, a fim de participar, na qualidade de representante de comissão vinculada ao CONDEGE, na 41ª Reunião Ordinária da Secretaria Nacional do Consumidor (SE",
+    "sugestao": null,
+    "auto": false
+   }
+  ]
+ },
+ {
+  "edicao": 2786,
+  "data": "2026-12-04",
+  "url": "https://diario.defensoria.am.def.br/wp-content/uploads/2026/12/Edicao_2786-2026__publicada_em_04_dezembro_de_2026.pdf",
+  "atos": [
+   {
+    "id": "2786-0-0",
+    "numero": "PORTARIA Nº 128/2026-ESUDPAM/DPE/AM",
+    "categorias": [
+     "coordenacao"
+    ],
+    "resumo": "Ato envolvendo Rachel Phanuelly Marinho e Silva",
+    "trecho": "PORTARIA Nº 128/2026-ESUDPAM/DPE/AM A DIRETORA DA ESCOLA SUPERIOR E A COORDENAÇÃO DA UNIDADE DE IRANDUBA DA DEFENSORIA PÚBLICA DO ESTADO DO AMAZONAS, no uso de suas atribuições, e considerando as disposições da Resolução nº 10/2019 – CSDPE/AM; RESOLVEM: I – TORNAR PÚBLICO o Resultado Final dos(as) candidatos(as) habili",
+    "sugestao": null,
+    "auto": false
+   }
+  ]
  }
 ]
