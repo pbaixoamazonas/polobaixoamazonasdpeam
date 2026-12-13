@@ -1673,5 +1673,34 @@
     "auto": false
    }
   ]
+ },
+ {
+  "edicao": 2789,
+  "data": "2026-12-11",
+  "url": "https://diario.defensoria.am.def.br/wp-content/uploads/2026/12/Edicao_2789-2026__publicada_em_11_dezembro_de_2026.pdf",
+  "atos": [
+   {
+    "id": "2789-0-0",
+    "numero": "PORTARIA Nº 1278/2026-GSPG/DPE/AM",
+    "categorias": [
+     "geral"
+    ],
+    "resumo": "Torna sem efeito ou encerra ato",
+    "trecho": "interromper por 48 horas o serviço de UTI aérea no início de novembro de 2026, o que compromete a transferência de pacientes graves e reforça a necessidade de medidas preventivas que evitem o agravamento do quadro de saúde da população; RESOLVE RECOMENDAR ao MUNICÍPIO DE PARINTINS e à SECRETARIA MUNICIPAL DE SAÚDE DE P",
+    "sugestao": null,
+    "auto": false
+   },
+   {
+    "id": "2789-0-1",
+    "numero": "PORTARIA Nº 1278/2026-GSPG/DPE/AM",
+    "categorias": [
+     "lotacao"
+    ],
+    "resumo": "Autorizar envolvendo Rachel Phanuelly Marinho e Silva, Monalysa Helena Lima Façanha, Camila Assunção Cavalcante, Stefany Coimbra Schmidt",
+    "trecho": "autorizar eventos públicos ao ar livre enquanto a qualidade do ar estiver classificada como ruim, muito ruim ou péssima, adiando-os ou transferindo-os para ambientes fechados, em observância aos parâmetros da Comunicação n. 07 da Rede CIEVS Parintins; V. Que suspendam as atividades físicas, esportivas e recreativas ao ",
+    "sugestao": null,
+    "auto": false
+   }
+  ]
  }
 ]
