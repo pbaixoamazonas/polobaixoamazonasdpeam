@@ -1702,5 +1702,72 @@
     "auto": false
    }
   ]
+ },
+ {
+  "edicao": 2791,
+  "data": "2026-12-16",
+  "url": "https://diario.defensoria.am.def.br/wp-content/uploads/2026/12/Edicao_2791-2026__publicada_em_16_dezembro_de_2026.pdf",
+  "atos": [
+   {
+    "id": "2791-0-0-6-0",
+    "numero": "PORTARIA Nº 1279/2026-GSPG/DPE/AM",
+    "categorias": [
+     "designacao"
+    ],
+    "resumo": "Designa Stefany Coimbra Schmidt para a 6ª DP do Polo do Baixo Amazonas, de 17/12/2026 a 18/12/2026",
+    "trecho": "I - DESIGNAR, cumulativamente, a Defensora Pública de 4ª Classe Stefany Coimbra Schmidt para atuar na 6ª Defensoria Pública do Polo do Baixo Amazonas, nos dias 17 e 18 de dezembro de 2026;",
+    "sugestao": {
+     "tipo": "designacao",
+     "dp": "dp6",
+     "defensor": "Stefany Coimbra Schmidt",
+     "inicio": "2026-12-17",
+     "fim": "2026-12-18"
+    },
+    "auto": true
+   },
+   {
+    "id": "2791-0-1-11-0",
+    "numero": "PORTARIA Nº 1279/2026-GSPG/DPE/AM",
+    "categorias": [
+     "designacao"
+    ],
+    "resumo": "Designa Monalysa Helena Lima Façanha para a 11ª DP do Polo do Baixo Amazonas, de 17/12/2026 a 18/12/2026",
+    "trecho": "II - DESIGNAR, cumulativamente, a Defensora Pública de 3ª Classe Monalysa Helena Lima Façanha para atuar na 11ª Defensoria Pública do Polo do Baixo Amazonas, nos dias 17 e 18 de dezembro de 2026. III - ATRIBUIR a contraprestação na forma do Ato Normativo nº 3/2025-GDPG/DPE/AM, de 22 de maio de 2025, em complemento com ",
+    "sugestao": {
+     "tipo": "designacao",
+     "dp": "dp11",
+     "defensor": "Monalysa Helena Lima Façanha",
+     "inicio": "2026-12-17",
+     "fim": "2026-12-18"
+    },
+    "auto": true
+   },
+   {
+    "id": "2791-1-0",
+    "numero": "PORTARIA Nº 1286/2026-GSPG/DPE/AM",
+    "categorias": [
+     "designacao",
+     "afastamento",
+     "plantao"
+    ],
+    "resumo": "Ato envolvendo Rachel Phanuelly Marinho e Silva, Stefany Coimbra Schmidt",
+    "trecho": "PORTARIA Nº 1286/2026-GSPG/DPE/AM O PRIMEIRO SUBDEFENSOR PÚBLICO GERAL DO ESTADO DO AMAZONAS, no uso das atribuições que lhe são conferidas pelo art. 10.º, da Lei Complementar n.º 01 de 30 de março de 1990, consolidada na forma do art. 9.º da Lei Promulgada n.º 51 de 21 de julho de 2004 e alterada pela Lei Complementar",
+    "sugestao": null,
+    "auto": false
+   },
+   {
+    "id": "2791-2-0",
+    "numero": "PORTARIA Nº 2240/2026-GDPG/DPE/AM",
+    "categorias": [
+     "designacao",
+     "afastamento",
+     "plantao"
+    ],
+    "resumo": "Designar envolvendo Christiano Pinheiro da Costa",
+    "trecho": "designar os membros da Defensoria Pública para o desempenho de tarefas especiais no âmbito da Defensoria Pública do Estado do Amazonas, na forma do art. 9º, inciso XI da Lei Complementar Estadual n. 01, de 30 de março de 1990; CONSIDERANDO a Resolução n.º 002/2013-CSDPE/AM, que regulamenta o Plantão dos Defensores Públ",
+    "sugestao": null,
+    "auto": false
+   }
+  ]
  }
 ]
