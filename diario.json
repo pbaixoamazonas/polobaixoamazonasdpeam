@@ -1769,5 +1769,131 @@
     "auto": false
    }
   ]
+ },
+ {
+  "edicao": 2792,
+  "data": "2026-12-17",
+  "url": "https://diario.defensoria.am.def.br/wp-content/uploads/2026/12/Edicao_2792-2026__publicada_em_17_dezembro_de_2026.pdf",
+  "atos": [
+   {
+    "id": "2792-0-16-4-0",
+    "numero": "PORTARIA Nº 1272/2026-GSPG/DPE/AM",
+    "categorias": [
+     "designacao"
+    ],
+    "resumo": "Designa Rachel Phanuelly Marinho e Silva para a 4ª DP do Polo do Baixo Amazonas, de 01/01/2027 a 31/03/2027",
+    "trecho": "XVII - DESIGNAR, cumulativamente, a Defensora Pública de 3ª Classe Rachel Phanuelly Marinho e Silva para atuar na 4ª Defensoria Pública do Polo do Baixo Amazonas, no período de 1º de janeiro de 2027 a 31 de março de 2027;",
+    "sugestao": {
+     "tipo": "designacao",
+     "dp": "dp4",
+     "defensor": "Rachel Phanuelly Marinho e Silva",
+     "inicio": "2027-01-01",
+     "fim": "2027-03-31"
+    },
+    "auto": true
+   },
+   {
+    "id": "2792-0-17-7-0",
+    "numero": "PORTARIA Nº 1272/2026-GSPG/DPE/AM",
+    "categorias": [
+     "designacao"
+    ],
+    "resumo": "Designa Rachel Phanuelly Marinho e Silva para a 7ª DP do Polo do Baixo Amazonas, de 01/01/2027 a 31/03/2027",
+    "trecho": "XVIII - DESIGNAR, cumulativamente, a Defensora Pública de 3ª Classe Rachel Phanuelly Marinho e Silva para atuar na 7ª Defensoria Pública do Polo do Baixo Amazonas (Nhamundá), no período de 1º de janeiro de 2027 a 31 de março de 2027;",
+    "sugestao": {
+     "tipo": "designacao",
+     "dp": "dp7",
+     "defensor": "Rachel Phanuelly Marinho e Silva",
+     "inicio": "2027-01-01",
+     "fim": "2027-03-31"
+    },
+    "auto": true
+   },
+   {
+    "id": "2792-0-18-8-0",
+    "numero": "PORTARIA Nº 1272/2026-GSPG/DPE/AM",
+    "categorias": [
+     "designacao"
+    ],
+    "resumo": "Designa Monalysa Helena Lima Façanha para a 8ª DP do Polo do Baixo Amazonas, de 01/01/2027 a 31/03/2027",
+    "trecho": "XIX - DESIGNAR, cumulativamente, a Defensora Pública de 3ª Classe Monalysa Helena Lima Façanha para atuar na 8ª Defensoria Pública do Polo do Baixo Amazonas (Nhamundá), no período de 1º de janeiro de 2027 a 31 de março de 2027;",
+    "sugestao": {
+     "tipo": "designacao",
+     "dp": "dp8",
+     "defensor": "Monalysa Helena Lima Façanha",
+     "inicio": "2027-01-01",
+     "fim": "2027-03-31"
+    },
+    "auto": true
+   },
+   {
+    "id": "2792-0-19-9-0",
+    "numero": "PORTARIA Nº 1272/2026-GSPG/DPE/AM",
+    "categorias": [
+     "designacao"
+    ],
+    "resumo": "Designa Monalysa Helena Lima Façanha para a 9ª DP do Polo do Baixo Amazonas, de 01/01/2027 a 31/03/2027",
+    "trecho": "XX - DESIGNAR, cumulativamente, a Defensora Pública de 3ª Classe Monalysa Helena Lima Façanha Assinado digitalmente por - DEFENSORIA PUBLICA DO ESTADO DO AMAZONAS:19421427000191. Data: 17/12/2026 22:59:39 ND= Common Name: DEFENSORIA PUBLICA DO ESTADO DO AMAZONAS:19421427000191; Organizational Unit: AC SyngularID Multip",
+    "sugestao": {
+     "tipo": "designacao",
+     "dp": "dp9",
+     "defensor": "Monalysa Helena Lima Façanha",
+     "inicio": "2027-01-01",
+     "fim": "2027-03-31"
+    },
+    "auto": true
+   },
+   {
+    "id": "2792-0-20-10-0",
+    "numero": "PORTARIA Nº 1272/2026-GSPG/DPE/AM",
+    "categorias": [
+     "designacao"
+    ],
+    "resumo": "Designa Christiano Pinheiro da Costa para a 10ª DP do Polo do Baixo Amazonas, de 01/01/2027 a 31/03/2027",
+    "trecho": "XXI - DESIGNAR, cumulativamente, o Defensor Público de 1ª Classe Christiano Pinheiro da Costa para atuar na 10ª Defensoria Pública do Polo do Baixo Amazonas (Barreirinha), no período de 1º de janeiro de 2027 a 31 de março de 2027;",
+    "sugestao": {
+     "tipo": "designacao",
+     "dp": "dp10",
+     "defensor": "Christiano Pinheiro da Costa",
+     "inicio": "2027-01-01",
+     "fim": "2027-03-31"
+    },
+    "auto": true
+   },
+   {
+    "id": "2792-0-21-11-0",
+    "numero": "PORTARIA Nº 1272/2026-GSPG/DPE/AM",
+    "categorias": [
+     "designacao"
+    ],
+    "resumo": "Designa Camila Assunção Cavalcante para a 11ª DP do Polo do Baixo Amazonas, de 01/01/2027 a 31/03/2027",
+    "trecho": "XXII - DESIGNAR, cumulativamente, a Defensora Pública de 4ª Classe Camila Assunção Cavalcante para atuar na 11ª Defensoria Pública do Polo do Baixo Amazonas (Barreirinha), no período de 1º de janeiro de 2027 a 31 de março de 2027;",
+    "sugestao": {
+     "tipo": "designacao",
+     "dp": "dp11",
+     "defensor": "Camila Assunção Cavalcante",
+     "inicio": "2027-01-01",
+     "fim": "2027-03-31"
+    },
+    "auto": true
+   },
+   {
+    "id": "2792-0-22-12-0",
+    "numero": "PORTARIA Nº 1272/2026-GSPG/DPE/AM",
+    "categorias": [
+     "designacao"
+    ],
+    "resumo": "Designa Stefany Coimbra Schmidt para a 12ª DP do Polo do Baixo Amazonas, de 01/01/2027 a 31/03/2027",
+    "trecho": "XXIII - DESIGNAR, cumulativamente, a Defensora Pública de 4ª Classe Stefany Coimbra Schmidt para atuar na 12ª Defensoria Pública do Polo do Baixo Amazonas (Barreirinha), no período de 1º de janeiro de 2027 a 31 de março de 2027;",
+    "sugestao": {
+     "tipo": "designacao",
+     "dp": "dp12",
+     "defensor": "Stefany Coimbra Schmidt",
+     "inicio": "2027-01-01",
+     "fim": "2027-03-31"
+    },
+    "auto": true
+   }
+  ]
  }
 ]
